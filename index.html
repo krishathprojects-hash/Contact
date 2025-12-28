@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact Us</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{
+  font-family: Arial, sans-serif;
+  background:#f2f2f2;
+  margin:0;
+}
+.contact-box{
+  max-width:600px;
+  margin:40px auto;
+  background:#fff;
+  padding:25px;
+  border-radius:8px;
+}
+h2{
+  text-align:center;
+}
+label{
+  font-weight:bold;
+  display:block;
+  margin-top:15px;
+}
+input, textarea{
+  width:100%;
+  padding:10px;
+  margin-top:5px;
+  border:1px solid #ccc;
+  border-radius:5px;
+}
+textarea{height:120px;}
+button{
+  margin-top:20px;
+  width:100%;
+  padding:12px;
+  background:#28a745;
+  color:#fff;
+  border:none;
+  border-radius:5px;
+  font-size:16px;
+}
+.note{
+  text-align:center;
+  margin-top:15px;
+  font-size:13px;
+  color:#666;
+}
+</style>
+</head>
+
+<body>
+
+<div class="contact-box">
+  <h2>Contact Us</h2>
+
+  <form onsubmit="return false;">
+    <label>Your Name</label>
+    <input type="text" placeholder="Enter your name">
+
+    <label>Email</label>
+    <input type="email" placeholder="Enter your email">
+
+    <label>Message</label>
+    <textarea placeholder="Type your message"></textarea>
+
+    <button type="submit">Send</button>
+  </form>
+
+  <div class="note">
+    This form is for contact purpose only.
+  </div>
+</div>
+
+</body>
+</html>
